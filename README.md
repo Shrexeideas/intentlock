@@ -76,8 +76,8 @@ Secrets live only in `.env` (gitignored). The browser never sees any secret.
 ## Roadmap
 
 - [x] Stage 1 — environment inspection, architecture scaffold, builds green
-- [ ] Stage 2 — full frontend/backend with demo catalogue and scenarios *(UI remains a scaffold; API surface is complete)*
+- [x] Stage 2 — full frontend/backend with demo catalogue and scenarios
 - [x] Stage 3 — intent parser + deterministic authorization engine (fail-closed, AI explain-only)
-- [ ] Stage 4 — PayPal Sandbox integration
+- [x] Stage 4 — PayPal Sandbox integration (real Sandbox order creation verified)
 - [ ] Stage 5 — tests, error handling, security checks
 - [ ] Stage 6 — UI polish, documentation, demo script
