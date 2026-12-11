@@ -88,7 +88,7 @@ export function EmptyState({ title, body, action }: { title: string; body: strin
 
 export function LoadingPanel({ label = "Working with the deterministic engine…" }: { label?: string }) {
   return (
-    <div className="card flex items-center gap-3 px-6 py-8">
+    <div className="card flex items-center gap-3 px-6 py-8" role="status" aria-live="polite">
       <span className="h-5 w-5 animate-spin rounded-full border-2 border-shield-500/30 border-t-shield-500" />
       <span className="text-sm text-slate-400">{label}</span>
     </div>
@@ -97,9 +97,9 @@ export function LoadingPanel({ label = "Working with the deterministic engine…
 
 export function ErrorPanel({ message, onRetry }: { message: string; onRetry?: () => void }) {
   return (
-    <div className="card border-alert-400/30 bg-alert-400/5 px-6 py-6">
+    <div className="card border-alert-400/30 bg-alert-400/5 px-6 py-6" role="alert">
       <p className="text-sm font-semibold text-alert-400">Something failed</p>
-      <p className="mt-1 max-w-xl text-sm text-slate-400">{message}</p>
+      <p className="mt-1 max-w-xl font-mono text-[13px] leading-relaxed text-slate-400">{message}</p>
       {onRetry && (
         <div className="mt-4">
           <Button variant="ghost" onClick={onRetry}>

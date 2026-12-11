@@ -198,10 +198,16 @@ export interface ApproveResponse {
 }
 
 async function fetchJson<T>(path: string, init?: RequestInit): Promise<T> {
-  const res = await fetch(path, {
-    headers: { "Content-Type": "application/json" },
-    ...init,
-  });
+  let res: Response;
+  try {
+    res = await fetch(path, {
+      headers: { "Content-Type": "application/json" },
+      ...init,
+    });
+  } catch {
+    // Network-level failure (server down, connection dropped) — fail clearly.
+    throw new Error("network_error: the INTENTLOCK API is unreachable — is the server running?");
+  }
   if (!res.ok) {
     const detail = await res.json().catch(() => ({}));
     // Server errors carry { error, detail } — surface the machine code plus detail.

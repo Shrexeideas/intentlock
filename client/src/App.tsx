@@ -31,6 +31,15 @@ export default function App() {
         </div>
         <footer className="border-t border-hairline py-6 text-center text-xs text-slate-500">
           INTENTLOCK · PayPal Sandbox only · No real products are purchased or shipped · Demo AI + deterministic engine
+          <span className="mx-2 text-slate-600">·</span>
+          <a
+            href="https://github.com/Shrexeideas/intentlock"
+            target="_blank"
+            rel="noreferrer noopener"
+            className="text-slate-400 underline-offset-2 hover:text-white hover:underline"
+          >
+            Source on GitHub
+          </a>
         </footer>
       </div>
     </FlowProvider>
