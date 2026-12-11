@@ -1,0 +1,32 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+.vite/
+coverage/
+tsconfig.tsbuildinfo/
+
+# Environment / secrets — never commit these.
+# NOTE: .env.example IS committed (it contains placeholders only).
+.env
+.env.*
+!.env.example
+
+# Database files (SQLite local dev data)
+*.sqlite
+*.sqlite3
+*.sqlite-wal
+*.sqlite-shm
+data/*.sqlite
+data/*.sqlite-wal
+data/*.sqlite-shm
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+.idea/
+.vscode/*
+!.vscode/extensions.json

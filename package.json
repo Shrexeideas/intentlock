@@ -1,0 +1,17 @@
+{
+  "name": "intentlock",
+  "version": "0.1.0",
+  "private": true,
+  "description": "INTENTLOCK — AI-powered purchase authorization layer for agentic commerce. Intent in, deterministic validation out, PayPal capture only when every mandatory condition passes.",
+  "scripts": {
+    "setup": "npm --prefix server install && npm --prefix client install",
+    "dev": "node scripts/dev.mjs",
+    "dev:server": "npm --prefix server run dev",
+    "dev:client": "npm --prefix client run dev",
+    "test": "npm --prefix server run test && npm --prefix client run test",
+    "build": "npm --prefix server run build && npm --prefix client run build"
+  },
+  "engines": {
+    "node": ">=24"
+  }
+}
